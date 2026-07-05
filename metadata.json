@@ -1,0 +1,8 @@
+{
+  "name": "Forgeline Agency",
+  "description": "Multi-page React website for a web and app development agency",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
